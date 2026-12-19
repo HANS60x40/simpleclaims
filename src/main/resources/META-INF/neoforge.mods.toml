@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="simpleclaims"
+version="1.0.0"
+displayName="SimpleClaims"
+description='''Простая система приватов: /claim pos1, pos2, create. Защита от чужих игроков и взрывов.'''
+authors="EGN"
+
+[[dependencies.simpleclaims]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.simpleclaims]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
